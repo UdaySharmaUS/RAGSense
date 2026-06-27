@@ -1,0 +1,16 @@
+.venv
+venv
+env
+__pycache__
+*.pyc
+.pytest_cache
+.git
+.gitignore
+.env
+data/uploads/*
+data/vectorstore/*
+!data/uploads/.gitkeep
+!data/vectorstore/.gitkeep
+*.log
+work
+outputs
